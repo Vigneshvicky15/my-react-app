@@ -7,7 +7,7 @@ const Sidebar = () => {
 
   const menuItems = [
     { icon: Home, path: '/', label: 'Home' },
-    { icon: Search, path: '/explore', label: 'Search' },
+  
     { icon: Compass, path: '/explore', label: 'Explore' },
     { icon: Heart, path: '/activity', label: 'Notifications' },
     { icon: MessageCircle, path: '/messages', label: 'Messages' },

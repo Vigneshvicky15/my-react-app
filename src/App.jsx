@@ -1,4 +1,4 @@
-import { BrowserRouter as Router, Routes, Route } from 'react-router-dom'
+import {  Routes, Route } from 'react-router-dom'
 import Navbar from './components/Navbar'
 import Sidebar from './components/Sidebar'
 import Feed from './pages/Feed'
@@ -11,7 +11,7 @@ import StoryViewer from './pages/StoryViewer'
 
 function App() {
   return (
-    <Router>
+    
       <div className="min-h-screen bg-gray-50">
         <Navbar />
         <div className="max-w-6xl mx-auto pt-14 md:pt-16">
@@ -31,7 +31,7 @@ function App() {
           </div>
         </div>
       </div>
-    </Router>
+   
   )
 }
 

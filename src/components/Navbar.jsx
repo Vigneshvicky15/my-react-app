@@ -60,7 +60,7 @@ const Navbar = () => {
               
               return (
                 <Link
-                  key={item.path}
+                  key={item.path + item.label}
                   to={item.path}
                   onClick={item.action}
                   className={`p-1.5 md:p-2 rounded-xl transition-all duration-200 ease-in-out hover:scale-105 active:scale-95 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-500 ${
