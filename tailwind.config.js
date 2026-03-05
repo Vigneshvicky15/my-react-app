@@ -17,10 +17,14 @@ export default {
           }
         }
       },
+      fontFamily: {
+        instagram: ['Grand Hotel', 'cursive'],
+      },
       animation: {
         'fade-in': 'fadeIn 0.3s ease-in-out',
         'scale-in': 'scaleIn 0.2s ease-in-out',
         'pop': 'pop 0.3s ease-in-out',
+        'like-heart': 'likeHeart 1s ease-in-out forwards',
       },
       keyframes: {
         fadeIn: {
@@ -35,6 +39,13 @@ export default {
           '0%': { transform: 'scale(1)' },
           '50%': { transform: 'scale(1.2)' },
           '100%': { transform: 'scale(1)' },
+        },
+        likeHeart: {
+          '0%': { transform: 'scale(0)', opacity: '0' },
+          '15%': { transform: 'scale(1.2)', opacity: '1' },
+          '30%': { transform: 'scale(1)', opacity: '1' },
+          '80%': { transform: 'scale(1)', opacity: '1' },
+          '100%': { transform: 'scale(1.5)', opacity: '0' },
         },
       },
     },

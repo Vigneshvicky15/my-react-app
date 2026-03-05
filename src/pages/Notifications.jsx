@@ -60,32 +60,31 @@ const Notifications = () => {
   }
 
   return (
-    <div className="max-w-2xl mx-auto px-2 md:px-4 py-4 md:py-8">
+    <div className="max-w-2xl mx-auto px-2 md:px-4 py-4 md:py-8 transition-colors duration-300">
       <div className="flex items-center gap-3 mb-6">
         <BackButton className="md:hidden" />
-        <h1 className="text-2xl font-semibold text-gray-900">Notifications</h1>
+        <h1 className="text-2xl font-semibold text-gray-900 dark:text-gray-100">Notifications</h1>
       </div>
 
-      <div className="bg-white rounded-xl border border-gray-200 shadow-sm overflow-hidden">
+      <div className="bg-white dark:bg-gray-800 rounded-xl border border-gray-200 dark:border-gray-700 shadow-sm overflow-hidden transition-colors duration-300">
         {notifications.length === 0 ? (
           <div className="p-12 text-center">
-            <p className="text-gray-500">No notifications yet</p>
+            <p className="text-gray-500 dark:text-gray-400">No notifications yet</p>
           </div>
         ) : (
-          <div className="divide-y divide-gray-200">
+          <div className="divide-y divide-gray-200 dark:divide-gray-700">
             {notifications.map((notification) => (
               <Link
                 key={notification.id}
                 to={notification.postImage ? '/' : `/profile/${notification.username}`}
-                className={`flex items-center gap-4 p-4 hover:bg-gray-50 transition-colors duration-200 ${
-                  !notification.read ? 'bg-blue-50' : ''
-                }`}
+                className={`flex items-center gap-4 p-4 hover:bg-gray-50 dark:hover:bg-gray-700/50 transition-colors duration-200 ${!notification.read ? 'bg-blue-50 dark:bg-blue-900/20' : ''
+                  }`}
               >
                 <div className="flex-shrink-0">
                   {getIcon(notification.type)}
                 </div>
                 <div className="w-10 h-10 rounded-full bg-gradient-to-tr from-yellow-400 via-red-500 to-purple-500 p-0.5 flex-shrink-0">
-                  <div className="w-full h-full rounded-full bg-white p-0.5">
+                  <div className="w-full h-full rounded-full bg-white dark:bg-gray-800 p-0.5">
                     <img
                       src={notification.avatar}
                       alt={notification.username}
@@ -94,11 +93,11 @@ const Notifications = () => {
                   </div>
                 </div>
                 <div className="flex-1 min-w-0">
-                  <p className="text-sm text-gray-900">
+                  <p className="text-sm text-gray-900 dark:text-gray-100">
                     <span className="font-semibold">{notification.username}</span>{' '}
-                    {notification.text}
+                    <span className="text-gray-600 dark:text-gray-300">{notification.text}</span>
                   </p>
-                  <p className="text-xs text-gray-500 mt-1">{notification.timestamp}</p>
+                  <p className="text-xs text-gray-500 dark:text-gray-400 mt-1">{notification.timestamp}</p>
                 </div>
                 {notification.postImage && (
                   <div className="flex-shrink-0">

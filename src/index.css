@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Grand+Hotel&display=swap');
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
@@ -12,7 +14,11 @@
   .instagram-gradient {
     background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
   }
-  
+
+  .font-instagram {
+    font-family: 'Grand Hotel', cursive !important;
+  }
+
   .instagram-gradient-text {
     @apply bg-clip-text text-transparent;
     background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
@@ -27,4 +33,3 @@
     display: none;
   }
 }
-

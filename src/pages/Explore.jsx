@@ -20,7 +20,7 @@ const Explore = () => {
           {[...Array(9)].map((_, i) => (
             <div
               key={i}
-              className="aspect-square bg-gray-200 rounded-lg animate-pulse"
+              className="aspect-square bg-gray-200 dark:bg-gray-800 rounded-lg animate-pulse"
             />
           ))}
         </div>
@@ -29,7 +29,7 @@ const Explore = () => {
           {posts.map((post, index) => (
             <div
               key={`${post.id}-${index}`}
-              className="relative group aspect-square bg-gray-200 rounded-lg overflow-hidden cursor-pointer hover:opacity-90 transition-all duration-300 ease-in-out hover:scale-[1.02] focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-500"
+              className="relative group aspect-square bg-gray-200 dark:bg-gray-800 rounded-lg overflow-hidden cursor-pointer hover:opacity-90 transition-all duration-300 ease-in-out hover:scale-[1.02] focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-500"
             >
               <img
                 src={post.image}
